@@ -1,0 +1,15 @@
+2025-03-01 07:55:01 INFO  [Kernel] System boot completed in 12.4 seconds
+2025-03-01 07:55:45 INFO  [Network] Interface eth0 up - IP assigned 192.168.1.10
+2025-03-01 07:56:12 INFO  [SSH] sshd service started on port 22
+2025-03-01 08:00:01 INFO  [Cron] Cron daemon started - 5 jobs scheduled
+2025-03-01 08:05:33 WARN  [Disk] Disk usage on /var reached 80% - 42GB of 50GB used
+2025-03-01 08:11:09 ERROR [SSH] Authentication failed for user 'root' from 203.0.113.77 - port 22
+2025-03-01 08:11:15 ERROR [SSH] Authentication failed for user 'root' from 203.0.113.77 - port 22
+2025-03-01 08:11:21 WARN  [SSH] Repeated failed attempts - possible brute force from 203.0.113.77
+2025-03-01 08:20:45 INFO  [SystemD] Service 'nginx' started successfully - PID 1482
+2025-03-01 08:30:00 INFO  [Cron] Job 'log_rotate' executed - rotated 6 log files
+2025-03-01 08:55:17 WARN  [Memory] Available memory dropped below 512MB - current: 489MB free
+2025-03-01 09:00:01 INFO  [Network] Firewall rule updated - blocked IP 203.0.113.77
+2025-03-01 09:05:44 ERROR [Disk] Write error on /dev/sdb1 - I/O error, 3 retries failed
+2025-03-01 09:08:22 WARN  [CPU] CPU usage at 91% for 60 seconds - process 'java' PID 2201
+2025-03-01 09:20:00 INFO  [Ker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 - pattigguh nel] Kernel update applied - reboot scheduled at 23:00
